@@ -1,0 +1,3 @@
+[submodule "wh-upstream-sync"]
+	path = wh-upstream-sync
+	url = https://github.com/atferrys/wh-upstream-sync
