@@ -14,10 +14,7 @@
 */
 // ==/WindhawkModReadme==
 
-#include <windows.h>
-#include <windhawk_api.h>
 #include <windhawk_utils.h>
-
 #include <atomic>
 #include <string>
 
