@@ -10,7 +10,7 @@
 
 // ==WindhawkModReadme==
 /*
-# Force Window Icons
+{@README.md, this is just a placeholder that will be replaced when the mod goes into the main windhawk-mods repo}
 */
 // ==/WindhawkModReadme==
 
